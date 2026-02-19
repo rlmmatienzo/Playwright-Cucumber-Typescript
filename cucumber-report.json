@@ -1,0 +1,187 @@
+[
+  {
+    "description": "",
+    "elements": [
+      {
+        "description": "",
+        "id": "basic-functionality-for-wd-site---glass-lewis-technical-assessment;verify-the-functionality-of-the-country-filter",
+        "keyword": "Scenario Outline",
+        "line": 6,
+        "name": "Verify the functionality of the Country filter",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the user is on the landing page for the WD site",
+            "match": {
+              "location": "file:\\C:\\Users\\ralph\\TypeScript%20Projects\\Sample\\Playwright-Cucumber-Typescript\\src\\test\\steps\\WDSteps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1779578800
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 7,
+            "name": "the Country filter is available",
+            "match": {
+              "location": "file:\\C:\\Users\\ralph\\TypeScript%20Projects\\Sample\\Playwright-Cucumber-Typescript\\src\\test\\steps\\WDSteps.ts:14"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 19842999
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 8,
+            "name": "the user selects \"<country>\" from the Country filter list on the left panel",
+            "match": {
+              "location": "file:\\C:\\Users\\ralph\\TypeScript%20Projects\\Sample\\Playwright-Cucumber-Typescript\\src\\test\\steps\\WDSteps.ts:19"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 5011338000,
+              "error_message": "Error: function timed out, ensure the promise resolves within 5000 milliseconds\n    at Timeout.<anonymous> (C:\\Users\\ralph\\TypeScript Projects\\Sample\\Playwright-Cucumber-Typescript\\node_modules\\@cucumber\\cucumber\\src\\time.ts:52:14)\n    at listOnTimeout (node:internal/timers:588:17)\n    at processTimers (node:internal/timers:523:7)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 9,
+            "name": "click on Update button for the country filter list",
+            "match": {
+              "location": "file:\\C:\\Users\\ralph\\TypeScript%20Projects\\Sample\\Playwright-Cucumber-Typescript\\src\\test\\steps\\WDSteps.ts:25"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 10,
+            "name": "the grid displays all meetings that are associated with the country \"<country>\" on the page",
+            "match": {
+              "location": "file:\\C:\\Users\\ralph\\TypeScript%20Projects\\Sample\\Playwright-Cucumber-Typescript\\src\\test\\steps\\WDSteps.ts:29"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "|country|\n|Belgium|",
+        "id": "basic-functionality-for-wd-site---glass-lewis-technical-assessment;",
+        "keyword": "Example",
+        "line": 11,
+        "name": "",
+        "steps": [],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "",
+        "id": "basic-functionality-for-wd-site---glass-lewis-technical-assessment;verify-the-functionality-of-the-search-bar",
+        "keyword": "Scenario Outline",
+        "line": 15,
+        "name": "Verify the functionality of the search bar",
+        "steps": [
+          {
+            "arguments": [],
+            "keyword": "Given ",
+            "line": 4,
+            "name": "the user is on the landing page for the WD site",
+            "match": {
+              "location": "file:\\C:\\Users\\ralph\\TypeScript%20Projects\\Sample\\Playwright-Cucumber-Typescript\\src\\test\\steps\\WDSteps.ts:7"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 1751957899
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "When ",
+            "line": 16,
+            "name": "the user searches for the company \"<company>\" in the top right search bar",
+            "match": {
+              "location": "file:\\C:\\Users\\ralph\\TypeScript%20Projects\\Sample\\Playwright-Cucumber-Typescript\\src\\test\\steps\\WDSteps.ts:36"
+            },
+            "result": {
+              "status": "passed",
+              "duration": 840949599
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 17,
+            "name": "the user clicks on the Company Name hyperlink from the search results",
+            "match": {
+              "location": "file:\\C:\\Users\\ralph\\TypeScript%20Projects\\Sample\\Playwright-Cucumber-Typescript\\src\\test\\steps\\WDSteps.ts:40"
+            },
+            "result": {
+              "status": "failed",
+              "duration": 5005792799,
+              "error_message": "Error: function timed out, ensure the promise resolves within 5000 milliseconds\n    at Timeout.<anonymous> (C:\\Users\\ralph\\TypeScript Projects\\Sample\\Playwright-Cucumber-Typescript\\node_modules\\@cucumber\\cucumber\\src\\time.ts:52:14)\n    at listOnTimeout (node:internal/timers:588:17)\n    at processTimers (node:internal/timers:523:7)"
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "Then ",
+            "line": 18,
+            "name": "the user lands on the vote card page containing the vote table",
+            "match": {
+              "location": "file:\\C:\\Users\\ralph\\TypeScript%20Projects\\Sample\\Playwright-Cucumber-Typescript\\src\\test\\steps\\WDSteps.ts:44"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          },
+          {
+            "arguments": [],
+            "keyword": "And ",
+            "line": 19,
+            "name": "\"<company>\" should appear in the top banner.",
+            "match": {
+              "location": "file:\\C:\\Users\\ralph\\TypeScript%20Projects\\Sample\\Playwright-Cucumber-Typescript\\src\\test\\steps\\WDSteps.ts:48"
+            },
+            "result": {
+              "status": "skipped",
+              "duration": 0
+            }
+          }
+        ],
+        "tags": [],
+        "type": "scenario"
+      },
+      {
+        "description": "|company|\n|Activision Blizzard Inc|",
+        "id": "basic-functionality-for-wd-site---glass-lewis-technical-assessment;",
+        "keyword": "Example",
+        "line": 20,
+        "name": "",
+        "steps": [],
+        "tags": [],
+        "type": "scenario"
+      }
+    ],
+    "id": "basic-functionality-for-wd-site---glass-lewis-technical-assessment",
+    "line": 1,
+    "keyword": "Feature",
+    "name": "Basic functionality for WD site - Glass Lewis Technical Assessment",
+    "tags": [],
+    "uri": "src\\test\\features\\scenarios.feature"
+  }
+]
